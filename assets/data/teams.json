@@ -1,0 +1,7 @@
+
+[
+    {"name": "Corinthians", "image": "/assets/images/corinthians.png"},
+    {"name": "Ceara", "image": "/assets/images/ceara.png"},
+    {"name": "Botafogo", "image": "/assets/images/botafogo.png"},
+    {"name": "Santos", "image": "/assets/images/fluminense.png"}
+]
